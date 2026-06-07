@@ -23,7 +23,7 @@ Please visit [Renegade Project Wiki](https://renegade-project.tech/en/home)
 - [Lumia950XLPkg](https://github.com/WOA-Project/Lumia950XLPkg)
 - BigfootACA and his [SimpleInit](https://github.com/BigfootACA/simple-init) and [LinuxSimpleMassStorage](https://github.com/BigfootACA/linux-simple-mass-storage)
 - fxsheep and his original edk2-sagit
-- [wwwwwwwwwwwwwwwwwwvvw](https://github.com/wwwwwwwwwwwwwwwwwwvvw) for sdm660 sources
+- [wwwwwwwwwwwwwwwwwwvvw](https://github.com/wwwwwwwwwwwwwwwwwwvvw) for sdm660 sources and his help
 - [Fraykiee](https://github.com/Fraykiee) for add platina support (and fix side keys and edk2)
 - All the developers and members of [Renegade Project](https://github.com/edk2-porting/) for offering efforts, equipments, valuable documents and more
 ## License
