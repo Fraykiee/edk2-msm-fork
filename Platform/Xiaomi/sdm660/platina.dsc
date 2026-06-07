@@ -30,3 +30,7 @@
   gRenegadePkgTokenSpaceGuid.PcdDeviceVendor|"Xiaomi"
   gRenegadePkgTokenSpaceGuid.PcdDeviceProduct|"Mi8Lite"
   gRenegadePkgTokenSpaceGuid.PcdDeviceCodeName|"platina"
+
+[Components.common]
+  # Minimal SPMI-based hardware key driver for menu navigation (Vol/Power).
+  Platform/Xiaomi/sdm660/platina/PlatinaKeypadDxe/PlatinaKeypadDxe.inf
