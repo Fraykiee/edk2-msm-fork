@@ -13,7 +13,7 @@ It can be used as a boot manager for multi-booting mainline Linux, Android and o
 
 ## User guide and documentations
 
-Please visit [Renegade Project Wiki](https://wiki.renegade-project.cn/)
+Please visit [Renegade Project Wiki](https://renegade-project.tech/en/home)
 
 ## Acknowledgements
 - Gustave Monce and his [SurfaceDuoPkg](https://github.com/WOA-Project/SurfaceDuoPkg)
@@ -23,6 +23,8 @@ Please visit [Renegade Project Wiki](https://wiki.renegade-project.cn/)
 - [Lumia950XLPkg](https://github.com/WOA-Project/Lumia950XLPkg)
 - BigfootACA and his [SimpleInit](https://github.com/BigfootACA/simple-init) and [LinuxSimpleMassStorage](https://github.com/BigfootACA/linux-simple-mass-storage)
 - fxsheep and his original edk2-sagit
+- [wwwwwwwwwwwwwwwwwwvvw](https://github.com/wwwwwwwwwwwwwwwwwwvvw) for sdm660 sources
+- [Fraykiee](https://github.com/Fraykiee) for add platina support (and fix side keys and edk2)
 - All the developers and members of [Renegade Project](https://github.com/edk2-porting/) for offering efforts, equipments, valuable documents and more
 ## License
 All code except drivers in GPLDriver directory are licensed under BSD 2-Clause. GPL Drivers are licensed under GPLv2 license.
