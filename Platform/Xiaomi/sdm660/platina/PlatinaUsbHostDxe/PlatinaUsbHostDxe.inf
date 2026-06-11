@@ -1,0 +1,39 @@
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = PlatinaUsbHostDxe
+  FILE_GUID                      = 51c4a1b6-7f4c-4a6e-9d28-1f3b8c5a7e10
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.1
+  ENTRY_POINT                    = PlatinaUsbHostDxeEntry
+
+[Sources]
+  PlatinaUsbHostDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+
+[LibraryClasses]
+  UefiDriverEntryPoint
+  UefiBootServicesTableLib
+  UefiLib
+  UefiRuntimeServicesTableLib
+  DebugLib
+  IoLib
+  BaseMemoryLib
+  NonDiscoverableDeviceRegistrationLib
+
+[Protocols]
+  gEdkiiNonDiscoverableDeviceProtocolGuid   ## PRODUCES
+  gEfiUsbIoProtocolGuid                     ## CONSUMES
+  gEfiSimpleTextInProtocolGuid              ## CONSUMES
+
+[Guids]
+  gEfiEventReadyToBootGuid
+
+[Depex]
+  # Require CPU arch protocol. The SPMI and Clock DXE drivers are in the
+  # Apriori list and load before us, so LocateProtocol at entry will succeed.
+  # Using only gEfiCpuArchProtocolGuid avoids a circular dependency since
+  # SPMI/Clock GUIDs are proprietary and not in any public .dec file here.
+  gEfiCpuArchProtocolGuid
