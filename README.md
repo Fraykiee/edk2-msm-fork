@@ -1,6 +1,6 @@
 # EDK2 UEFI firmware for Qualcomm Snapdragon platforms
 
-![banner_wide_dark](https://user-images.githubusercontent.com/17036722/199902341-b086ec31-8d5c-4766-953a-8b9e1492de8b.png)
+![banner_wide_dark](https://github.com/Fraykiee/edk2-msm-fork/blob/device/platina/banner-platina.png)
 
 ![Github](https://img.shields.io/github/downloads/edk2-porting/edk2-sdm845/total)
 ![Github](https://img.shields.io/github/v/release/edk2-porting/edk2-sdm845?include_prereleases)
